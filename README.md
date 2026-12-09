@@ -125,7 +125,7 @@ Re-encrypting signs out every device, so you'll sign in once more afterwards. Or
 | `tools/encrypt.mjs` | Builds `hub.enc` from `hub-source/` |
 | `styles.css` | All styling, same design language as the Photography Globe in blue |
 | `assets/previews/` | Card images: one of your French Alps photos, and two drawn illustrations |
-| `assets/fonts/` | Archivo, Manrope and JetBrains Mono, the same fonts as the Photography Globe (free licences included) |
+| `assets/fonts/` | Manrope and JetBrains Mono (free licences included) |
 
 - **Addresses:** the hub uses `#/` for home and `#/photography`, `#/movies`, `#/portfolio` for each
   site, so the browser's back button works and you can bookmark a site inside the hub.

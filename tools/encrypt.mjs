@@ -5,7 +5,8 @@
      node tools/encrypt.mjs path/to/hub-source
 
    hub-source/ holds the private, readable hub: shell.html (the page layout),
-   projects.js (the site list), app.js (the behaviour) and private/ (images
+   projects.js (the site list), analytics.js (the Analytics page, optional),
+   app.js (the behaviour) and private/ (images
    that should only be seen after signing in, bundled into the encrypted file). It is NOT kept in
    this public repository. This script asks for the username and password
    (or reads HUB_USER and HUB_PASS), then writes hub.enc next to index.html.
@@ -64,7 +65,12 @@ const inline = (code) =>
 const payload = {
   v: 1,
   html: await readFile(join(srcDir, 'shell.html'), 'utf8'),
-  scripts: [inline(await readFile(join(srcDir, 'projects.js'), 'utf8')), inline(await readFile(join(srcDir, 'app.js'), 'utf8'))],
+  // Run in this order; analytics.js is optional and registers its page before app.js routes.
+  scripts: [
+    inline(await readFile(join(srcDir, 'projects.js'), 'utf8')),
+    ...(await readFile(join(srcDir, 'analytics.js'), 'utf8').then((code) => [code], () => [])),
+    inline(await readFile(join(srcDir, 'app.js'), 'utf8')),
+  ],
 };
 
 // The username is case-insensitive ("bryce" works too); the password is exact.

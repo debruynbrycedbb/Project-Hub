@@ -16,8 +16,8 @@ One page that brings together eleven sites:
 | Weeknight | Recipes and weekly meal planner | `https://debruynbrycedbb.github.io/Recipe-Site/` |
 | Moon Racer | 3D driving game | `https://debruynbrycedbb.github.io/Moon-Racer/` |
 
-The hub lives at **https://debruynbrycedbb.github.io/Project-Hub/** (until November 2026 it was on
-bdbcloud.site, which now belongs to my public hub, `BDB-Public-Hub`). A sidebar lists the sites, and
+The hub lives at **https://bdbsites.cloud** (since December 2026; the old
+https://debruynbrycedbb.github.io/Project-Hub/ address redirects there). A sidebar lists the sites, and
 each opens **inside the hub**, with a slim bar to go back, reload, or open the site in its own tab. The homepage has a short card for each site.
 
 Plain HTML, CSS and JavaScript. No build step, no npm, no accounts, nothing to pay for.
@@ -74,8 +74,8 @@ Untick **Keep me signed in** if that ever matters. The Photography Globe has its
    **Deploy from a branch**, branch **main**, folder **/ (root)**, and press **Save**.
 4. After a minute or two the hub is live at `https://debruynbrycedbb.github.io/Project-Hub/`
    (the last part is whatever you named the repository).
-5. No custom domain: there is no `CNAME` file, so the hub stays on its github.io address. To give
-   it a domain, enter it under **Settings → Pages → Custom domain**.
+5. Custom domain: the `CNAME` file holds `bdbsites.cloud` (set under **Settings → Pages →
+   Custom domain**; DNS at Namecheap).
 
 You can also double-click `index.html` to try it on your computer first.
 

@@ -8,7 +8,7 @@ One page that brings together eleven sites:
 | CineVault | Movie and series tracker | `https://debruynbrycedbb.github.io/Movies-and-Series-Site/` |
 | Ledgerline | Portfolio tracker | `https://debruynbrycedbb.github.io/Portfolio-Tracker-/` |
 | Travel World Map | Travel map | `https://debruynbrycedbb.github.io/Travel-World-Map/` |
-| Interactive CV | Interactive CV | `https://debruynbrycedbb.github.io/Interactive-CV-Website/` |
+| Interactive CV | Interactive CV | `https://bdbexperience.site/` |
 | StudyVault | Study vault | `https://debruynbrycedbb.github.io/StudyVault-Website/` |
 | Jackob | 3D product showcase (Three.js, Blender models) | `https://debruynbrycedbb.github.io/Jackob-Blender-Site/` |
 | Georgina Marrison | Painting portfolio | `https://debruynbrycedbb.github.io/Georgina-Example-Portfolio/` |
